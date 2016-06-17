@@ -1,10 +1,11 @@
 1. apt-get install playonlinux
 2. Run playonlinux
-3. Add a new program
-4. Install to a virtual drive
-5. Call it XenCenter
-6. Select "Use another version of wine, configure wine, install some libraries"
-7. "Windows 7"
-8. "32-bit windows installation"
-9. POL_install_dotnet45, POL_Install_ie8, POL_Install_tahoma2
-10. Install XenCenter
+3. Tools -> Manage Wine Versions.  Install wine 1.8.3 32-bit
+4. Add a new program
+5. Install to a virtual drive
+6. Call it XenCenter
+7. Select "Use another version of wine, configure wine, install some libraries"
+8. "Windows 7"
+9. "32-bit windows installation"
+10. POL_install_dotnet45, POL_Install_ie8, POL_Install_tahoma2
+11. Install XenCenter
