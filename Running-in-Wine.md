@@ -11,3 +11,6 @@
 10. POL_install_dotnet45, POL_Install_ie8, POL_Install_tahoma2
 11. Install XenCenter
 12. Connect to your XenServer, :80 due to SSL not working.
+13. Full access all accounts
+14. Developer app accounts
+15. Enable all access 
